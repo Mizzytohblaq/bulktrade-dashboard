@@ -13,7 +13,8 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-st.title("📊 Bulktrade Trading Stats")
+st.title("📊 Bulktrade Testnet Dashboard")
+
 st.markdown("""
 <div style='text-align: right;'>
     <a href='https://x.com/mizzytohblaq' target='_blank'
@@ -23,7 +24,8 @@ st.markdown("""
     </a>
 </div>
 """, unsafe_allow_html=True)
-st.markdown("Enter bulk wallet address to view your trading stats")
+
+st.markdown("Enter your bulk address to view your trading stats")
 
 wallet = st.text_input("🔍 Paste Wallet Address", placeholder="e.g. AG5EgSvBaELeu381EYGBmewCx32UqDuHs4jNV7NCfNJV")
 
