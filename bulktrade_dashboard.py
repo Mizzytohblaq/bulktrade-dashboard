@@ -3,7 +3,26 @@ import requests
 
 st.set_page_config(page_title="Bulktrade Dashboard", page_icon="📊", layout="wide")
 
+st.markdown("""
+<style>
+    #MainMenu {visibility: hidden;}
+    footer {visibility: hidden;}
+    header {visibility: hidden;}
+    .stDeployButton {display: none;}
+    [data-testid="stToolbar"] {visibility: hidden;}
+</style>
+""", unsafe_allow_html=True)
+
 st.title("📊 Bulktrade Trading Stats")
+st.markdown("""
+<div style='text-align: right;'>
+    <a href='https://x.com/mizzytohblaq' target='_blank'
+    style='background-color:#1DA1F2; color:white; padding:8px 16px;
+    border-radius:20px; text-decoration:none; font-weight:bold;'>
+    🐦 Get Help on X
+    </a>
+</div>
+""", unsafe_allow_html=True)
 st.markdown("Enter bulk wallet address to view your trading stats")
 
 wallet = st.text_input("🔍 Paste Wallet Address", placeholder="e.g. AG5EgSvBaELeu381EYGBmewCx32UqDuHs4jNV7NCfNJV")
